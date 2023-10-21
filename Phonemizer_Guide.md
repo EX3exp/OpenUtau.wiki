@@ -75,4 +75,5 @@ Use 'aX' instead of 'a X'=False
 > *True*이면 받침 음소에 `<모음><받침>`(예: ang) 사용, *False*면 받침 음소에 `<vowel> <batchim>`(example: a ng)사용
 ### KO CBNN (Korean CBNN)
 ![image](https://github.com/stakira/OpenUtau/assets/100339835/86a9b181-7e59-4be4-8da7-45f9bc7c0238)
-
+- CBNN 음원 뿐만 아닌 기존 CVC 음원들을 넣어도 작동합니다.
+- 접미사가 있는 발음(예: nya3)을 음원이 보유하고 있지 않으면, 자동적으로 접미사가 없는 발음(nya)을 적용해서 음소를 배치합니다. 
